@@ -17,6 +17,10 @@
 
 SPERA (Spherical Prior EEG Representation Architecture) is a JEPA-based EEG foundation model that combines a Legendre spherical prior for electrode geometry, hybrid factorized/full attention, and a relational spectral regularizer. The model is pretrained on approximately **80,000 hours of EEG from 29,048 subjects across 106 datasets** and evaluated across nine downstream tasks.
 
+- Paper: [arXiv:2610.10571](https://arxiv.org/abs/2610.10571)
+- Pretrained model weight: [SPERA (Hugging Face)](https://huggingface.co/sees4321/SPERA_EEG)
+
+
 ## Method Overview
 
 - **Hybrid attention:** temporal attention within each channel, followed by spatial attention within each time patch; every fourth block uses full attention.
